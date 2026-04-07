@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@layer base {
+  :root {
+    --background: 222 18% 5%;
+    --foreground: 210 15% 88%;
+
+    --card: 220 16% 8%;
+    --card-foreground: 210 15% 88%;
+
+    --popover: 220 16% 8%;
+    --popover-foreground: 210 15% 88%;
+
+    --primary: 195 85% 55%;
+    --primary-foreground: 222 18% 5%;
+
+    --secondary: 220 14% 12%;
+    --secondary-foreground: 210 12% 65%;
+
+    --muted: 220 14% 14%;
+    --muted-foreground: 215 10% 40%;
+
+    --accent: 200 80% 50%;
+    --accent-foreground: 222 18% 5%;
+
+    --destructive: 0 50% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 12% 14%;
+    --input: 220 14% 12%;
+    --ring: 195 85% 55%;
+
+    --radius: 1rem;
+
+    --reactor-core: 195 90% 60%;
+    --reactor-glow: 195 100% 70%;
+    --reactor-ring: 200 60% 45%;
+    --reactor-dim: 200 40% 25%;
+
+    --sidebar-background: 222 18% 5%;
+    --sidebar-foreground: 210 15% 88%;
+    --sidebar-primary: 195 85% 55%;
+    --sidebar-primary-foreground: 222 18% 5%;
+    --sidebar-accent: 220 14% 12%;
+    --sidebar-accent-foreground: 210 12% 65%;
+    --sidebar-border: 220 12% 14%;
+    --sidebar-ring: 195 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-subtle {
+    @apply text-muted-foreground;
+  }
+
+  .glass {
+    @apply bg-card/50 backdrop-blur-xl border border-border/50 rounded-2xl;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
